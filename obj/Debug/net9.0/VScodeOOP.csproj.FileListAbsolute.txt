@@ -1,0 +1,14 @@
+E:\OOP\VScodeOOP\bin\Debug\net9.0\VScodeOOP.exe
+E:\OOP\VScodeOOP\bin\Debug\net9.0\VScodeOOP.deps.json
+E:\OOP\VScodeOOP\bin\Debug\net9.0\VScodeOOP.runtimeconfig.json
+E:\OOP\VScodeOOP\bin\Debug\net9.0\VScodeOOP.dll
+E:\OOP\VScodeOOP\bin\Debug\net9.0\VScodeOOP.pdb
+E:\OOP\VScodeOOP\obj\Debug\net9.0\VScodeOOP.GeneratedMSBuildEditorConfig.editorconfig
+E:\OOP\VScodeOOP\obj\Debug\net9.0\VScodeOOP.AssemblyInfoInputs.cache
+E:\OOP\VScodeOOP\obj\Debug\net9.0\VScodeOOP.AssemblyInfo.cs
+E:\OOP\VScodeOOP\obj\Debug\net9.0\VScodeOOP.csproj.CoreCompileInputs.cache
+E:\OOP\VScodeOOP\obj\Debug\net9.0\VScodeOOP.dll
+E:\OOP\VScodeOOP\obj\Debug\net9.0\refint\VScodeOOP.dll
+E:\OOP\VScodeOOP\obj\Debug\net9.0\VScodeOOP.pdb
+E:\OOP\VScodeOOP\obj\Debug\net9.0\VScodeOOP.genruntimeconfig.cache
+E:\OOP\VScodeOOP\obj\Debug\net9.0\ref\VScodeOOP.dll
